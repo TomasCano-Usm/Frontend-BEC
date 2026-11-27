@@ -1,0 +1,24 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+.vite/
+*.log
+referencias/
+reference-*.png
+tsconfig.tsbuildinfo
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+.envrc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local tooling artifacts
+coverage/
+.DS_Store
