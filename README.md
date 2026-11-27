@@ -13,7 +13,6 @@ Este proyecto vive en `frontend1-BEC`; no modifica ni se conecta al proyecto `WW
 En PowerShell o una terminal de Windows:
 
 ```powershell
-cd C:\Users\gtoma\Desktop\frontend1-BEC
 pnpm install --frozen-lockfile
 pnpm dev
 ```
